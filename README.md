@@ -37,3 +37,6 @@ O sistema adota a **Arquitetura Monolítica em Camadas (padrão MVC — Model-Vi
 * **RF02 — Catálogo de Produtos e Estoque:** Cadastro de itens por categoria (*Cama, Mesa, Banho e Enxoval*), preço unitário, quantidade atual e alerta de estoque mínimo.
 * **RF03 — Lançamento de Venda a Prazo (Fiado) / Encomenda:** Cálculo automático do valor total da venda, acréscimo no saldo devedor do cliente e desconto simultâneo no estoque em transação ACID.
 * **RF04 — Registro de Pag
+
+## Status do Projeto
+MVP em validacao continua (ODS 8).
