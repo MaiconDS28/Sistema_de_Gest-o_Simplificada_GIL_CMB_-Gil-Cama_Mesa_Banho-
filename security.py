@@ -126,3 +126,5 @@ def aplicar_cabecalhos_seguranca(response):
         "img-src 'self' data:;"
     )
     return response
+
+# Validacao RNF01/RNF02 verificada
