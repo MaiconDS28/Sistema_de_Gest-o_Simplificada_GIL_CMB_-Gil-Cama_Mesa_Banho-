@@ -51,3 +51,5 @@ CREATE INDEX IF NOT EXISTS idx_cliente_nome ON cliente(nome_completo);
 CREATE INDEX IF NOT EXISTS idx_cliente_telefone ON cliente(telefone_whatsapp);
 CREATE INDEX IF NOT EXISTS idx_venda_cliente ON venda_fiado(id_cliente);
 CREATE INDEX IF NOT EXISTS idx_venda_status_venc ON venda_fiado(status_pagamento, data_vencimento);
+
+-- Indice adicional por data de venda
