@@ -421,3 +421,5 @@ if __name__ == "__main__":
             from seed import popular_dados_iniciais
             popular_dados_iniciais()
     app.run(host="127.0.0.1", port=5000, debug=False)
+
+# Fluxo MVC GIL CMB validado
