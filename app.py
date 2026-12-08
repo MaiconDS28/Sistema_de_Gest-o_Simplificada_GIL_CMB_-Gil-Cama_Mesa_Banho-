@@ -409,6 +409,13 @@ def criar_app():
         from urllib.parse import quote
         return f"https://wa.me/{digitos}?text={quote(msg)}"
 
+    if db_url != "sqlite:///:memory:":
+        with app.app_context():
+            db.create_all()
+            if Usuario.query.count() == 0:
+                from seed import popular_dados_iniciais
+                popular_dados_iniciais()
+
     return app
 
 
