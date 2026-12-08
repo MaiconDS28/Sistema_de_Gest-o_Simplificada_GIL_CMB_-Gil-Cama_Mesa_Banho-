@@ -26,7 +26,7 @@ jobs:
 
       - name: Executar testes unitarios e de integracao com cobertura
         env:
-          DATABASE_URL: sqlite:///:memory:
-          SECRET_KEY: chave-teste-ci-gil-cmb
+          DATABASE_URL: 'sqlite:///:memory:'
+          SECRET_KEY: 'chave-teste-ci-gil-cmb'
         run: |
           pytest -v --cov=app --cov=models --cov=security --cov-report=term-missing
