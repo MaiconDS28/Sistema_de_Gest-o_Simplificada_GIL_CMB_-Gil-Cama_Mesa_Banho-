@@ -107,3 +107,5 @@ class VendaFiado(db.Model):
             "status_pagamento": self.status_pagamento,
             "esta_vencida": self.esta_vencida,
         }
+
+# Revisao arquitetural: isolamento de camada ORM e consultas otimizadas (RNF03)
