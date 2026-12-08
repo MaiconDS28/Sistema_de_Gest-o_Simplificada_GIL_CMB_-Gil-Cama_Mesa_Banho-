@@ -128,3 +128,5 @@ def aplicar_cabecalhos_seguranca(response):
     return response
 
 # Validacao RNF01/RNF02 verificada
+
+# Revisao de seguranca: sanitizacao regex anti-XSS e validacao OWASP (RNF02)
